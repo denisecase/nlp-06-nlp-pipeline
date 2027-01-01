@@ -1,5 +1,8 @@
 # Project Instructions
 
+Use with the [EPIC Workflows](https://professional-analytics.github.io/epic/).
+If your machine is not ready, complete [Setup](https://professional-analytics.github.io/setup/) first.
+
 ## Goal
 
 Apply **natural language processing**
@@ -12,14 +15,9 @@ in an integrated NLP pipeline.
 
 Use an Extract, Validate, Transform, Analyze, Load (EVTAL) pipeline.
 
-## A. Set Up Machine
+## Explore the Example Project
 
-Complete [Workflow A: Set Up Machine](https://denisecase.github.io/pro-analytics-02/workflow-a-set-up-machine/)
-if your machine is not ready.
-
-## B. Explore Example Project
-
-Follow [Workflow B: Explore Example Project](https://denisecase.github.io/pro-analytics-02/workflow-b-explore-example-project/).
+Follow [E. Explore](https://professional-analytics.github.io/epic/explore/).
 
 Explore how the example:
 
@@ -36,43 +34,29 @@ Consider how preprocessing choices
 affect the resulting token frequencies
 and type-token ratio.
 
-## C. Start New Project
+## Perform a First Technical Modification
 
-Follow [Workflow C: Start New Project](https://denisecase.github.io/pro-analytics-02/workflow-c-start-new-project/).
+Follow [P. Perform](https://professional-analytics.github.io/epic/perform/).
 
 IMPORTANT: New repository name:
 **nlp-06-nlp-pipeline-custom**.
 
 VERIFY: You have completed git add-commit-push to GitHub at least twice.
 
-## D. Apply Skills
-
-Follow [Workflow D: Apply Skills](https://denisecase.github.io/pro-analytics-02/workflow-d-apply-skills/).
-
-**Your problem:** Investigate the vocabulary
-and linguistic patterns of an academic paper
-using an integrated NLP pipeline.
-
-Use the academic paper selected
-for your Module 05 custom project.
-
-Build on your previous work with
-HTML extraction and structured data.
-
-Keep the original `.py` files as working examples.
-Create and modify copies for your custom processing stages.
-
-Update the pipeline imports as needed
-so your custom implementation executes.
-
-### Progression 1. Your Project Works Like the Example
+### Your Project Works Like the Example
 
 Ensure your new custom project runs like the example.
 
 Verify that key files have been updated to use **your GitHub account** and
 the **new custom repository name**.
 
-### Progression 2. Make a Technical Modification
+### Make a Technical Modification
+
+Keep the original `.py` files as working examples.
+Create and modify copies for your custom processing stages.
+
+Update the pipeline imports as needed
+so your custom implementation executes.
 
 Change one feature of the NLP analysis.
 
@@ -85,7 +69,19 @@ and verify that the visualization changes.
 Explain how the modification
 affects the presentation of the results.
 
-### Progression 3. Apply to a New Problem
+## Implement a Custom Project (Using These Techniques)
+
+Follow [I. Implement](https://professional-analytics.github.io/epic/implement/).
+
+**Your problem:** Investigate the vocabulary
+and linguistic patterns of an academic paper
+using an integrated NLP pipeline.
+
+Use the academic paper selected
+for your Module 05 custom project.
+
+Build on your previous work with
+HTML extraction and structured data.
 
 Adapt the EVTAL pipeline
 to analyze your selected academic paper.
@@ -117,9 +113,9 @@ Explain:
 The goal is to integrate the skills from earlier modules
 into a complete, interpretable NLP workflow.
 
-## E. Finalize Project
+## Communicate Results Professionally
 
-Follow [Workflow E: Finalize Project](https://denisecase.github.io/pro-analytics-02/workflow-e-finalize/).
+Follow [C. Communicate](https://professional-analytics.github.io/epic/communicate/).
 
 Use `docs/index.md` to report:
 
@@ -145,7 +141,7 @@ Include a clickable link to your repository and artifacts.
 - [ ] The processed dataset and visualization artifacts are available.
 - [ ] The preprocessing choices and NLP results are interpreted.
 - [ ] All necessary commands are provided and work successfully.
-- [ ] Links to the Professional Python Guide (pro-analytics-02) remain unchanged.
+- [ ] Links to the EPIC Workflows remain unchanged.
 - [ ] Commit history shows **at least** the git add-commit-push history required in the instructions.
 
 ---
