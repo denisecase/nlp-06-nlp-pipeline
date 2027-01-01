@@ -2,7 +2,9 @@
 
 Web Mining and Applied NLP | Project 06 | Example Report
 
-## Overview
+## Example Project
+
+### Overview
 
 This project introduces a complete
 natural language processing pipeline
@@ -21,7 +23,7 @@ by introducing an explicit Analyze stage.
 The resulting architecture is
 Extract, Validate, Transform, Analyze, Load (EVTAL).
 
-## Tools and Methods
+### Tools and Methods
 
 The project uses:
 
@@ -59,7 +61,7 @@ and other derived text features.
 The Analyze stage produces a token frequency chart
 and a word cloud.
 
-## Verification
+### Verification
 
 A successful execution displays:
 
@@ -80,6 +82,31 @@ and persist web text data.
 
 Automated tests provide additional verification
 of the pipeline's expected behavior.
+
+### Interpretation
+
+Natural language processing requires
+more than extracting text from documents.
+
+Text must be represented in ways
+that support meaningful analysis.
+
+Token frequencies describe recurring vocabulary,
+while unique token counts and type-token ratios
+provide measures of vocabulary diversity.
+
+Visualizations help reveal dominant terms
+and suggest questions for further investigation.
+
+Preprocessing decisions affect these results.
+Removing punctuation, normalizing text,
+and filtering stopwords may reduce noise,
+but can also remove meaningful linguistic information.
+
+These techniques remain relevant
+for inspectable NLP workflows,
+even as modern language models provide
+additional approaches to language understanding.
 
 ## Perform Initial Technical Modification
 
@@ -106,30 +133,38 @@ Replace this with a description of what you observed after making the change.
 Did it match your prediction?
 Briefly explain.
 
-## Interpretation
+## Custom Project
 
-Natural language processing requires
-more than extracting text from documents.
+Complete the sections that fit this project.
+Leave the others for later.
 
-Text must be represented in ways
-that support meaningful analysis.
+### Question
 
-Token frequencies describe recurring vocabulary,
-while unique token counts and type-token ratios
-provide measures of vocabulary diversity.
+Replace this with what you wanted to learn from the text.
 
-Visualizations help reveal dominant terms
-and suggest questions for further investigation.
+### Source
 
-Preprocessing decisions affect these results.
-Removing punctuation, normalizing text,
-and filtering stopwords may reduce noise,
-but can also remove meaningful linguistic information.
+Replace this with where the text came from and who wrote it.
 
-These techniques remain relevant
-for inspectable NLP workflows,
-even as modern language models provide
-additional approaches to language understanding.
+### Acquisition and Validation
+
+Replace this with how you collected the text and checked its structure.
+
+### Cleaning
+
+Replace this with your cleaning decisions and what they removed.
+
+### Exploration
+
+Replace this with the tokens, patterns, or measures you examined.
+
+### Findings
+
+Replace this with what you found. Include a chart or word cloud.
+
+### Limitations
+
+Replace this with what the results cannot tell you.
 
 ## Documentation Index
 
