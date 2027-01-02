@@ -186,4 +186,4 @@ Replace this with what the results cannot tell you.
 - [Project Instructions](project-instructions.md)
 - [NLP Evolution](nlp-evolution.md)
 - [EPIC Workflows](https://professional-analytics.github.io/epic/)
-- [Professional Python Project Explainer](https://pup-pack.github.io/professional-python-project-explainer/)
+- [Silent Helpers](https://github.com/pup-pack/templates/blob/main/docs/silent-helpers.md): why projects have so many files

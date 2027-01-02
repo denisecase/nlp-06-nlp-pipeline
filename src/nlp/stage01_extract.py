@@ -73,7 +73,8 @@ def run_extract(
     # Use the write_text() method of the raw_html_path to
     # save the raw HTML data to a file.
     # Specify the encoding as "utf-8" to ensure proper handling of special characters.
-    raw_html_path.write_text(html_content, encoding="utf-8")
+    # REQ: Write UTF-8 with LF line endings so results match on every system.
+    raw_html_path.write_text(html_content, encoding="utf-8", newline="\n")
 
     # Use log.info() to log the source URL (a string).
     # Use a formatted string (f-string) to include the variable in the log message.

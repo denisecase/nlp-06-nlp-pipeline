@@ -38,8 +38,8 @@ and type-token ratio.
 
 Follow [P. Perform](https://professional-analytics.github.io/epic/perform/).
 
-IMPORTANT: New repository name:
-**nlp-06-nlp-pipeline-custom**.
+IMPORTANT: Use the same repository name:
+**nlp-06-nlp-pipeline**.
 
 VERIFY: You have completed git add-commit-push to GitHub at least twice.
 
@@ -47,8 +47,7 @@ VERIFY: You have completed git add-commit-push to GitHub at least twice.
 
 Ensure your new custom project runs like the example.
 
-Verify that key files have been updated to use **your GitHub account** and
-the **new custom repository name**.
+Verify that key files have been updated to use **your GitHub account**.
 
 ### Make a Technical Modification
 
@@ -131,10 +130,8 @@ Include a clickable link to your repository and artifacts.
 ## Success
 
 - [ ] README.md project-specific links use **your GitHub account**.
-- [ ] README.md project-specific links use **your custom repository name**.
 - [ ] docs/index.md project-specific links use **your GitHub account**.
-- [ ] docs/index.md project-specific links use **your custom repository name**.
-- [ ] pyproject.toml `name` has been changed to use **your custom repository name**.
+- [ ] The repository name and the pyproject.toml `name` are unchanged.
 - [ ] The `src/nlp` folder reflects your authorship and custom work.
 - [ ] The custom EVTAL pipeline processes your selected document.
 - [ ] The processed dataset and visualization artifacts are available.
